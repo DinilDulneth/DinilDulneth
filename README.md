@@ -295,7 +295,7 @@ A fast learner, strong collaborator, and problem solver — I enjoy turning comp
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
   <br/><br/>
-  <a href="https://disura-harmony-hub.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+  <a href="https://disura-harmony-hub.vercel.app/"><img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1798356456/Screenshot_2026-12-27_125636_yvydqa.png" /></a>
 </td>
 
 <td width="25%" valign="top" align="center" colspan="3">
