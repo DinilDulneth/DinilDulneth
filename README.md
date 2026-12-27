@@ -286,7 +286,7 @@ A fast learner, strong collaborator, and problem solver — I enjoy turning comp
 <tr>
 <td width="25%" valign="top" align="center">
   <a href="https://disura-harmony-hub.vercel.app/">
-    <img src="https://placehold.co/600x400/0D1B2A/57C5F7?text=Disura+Harmony+Hub&font=jetbrains-mono" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+    <img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1798356456/Screenshot_2026-12-27_125636_yvydqa.png" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
   </a>
   <br/>
   <b>Disura Harmony Hub</b><br/>
@@ -295,7 +295,7 @@ A fast learner, strong collaborator, and problem solver — I enjoy turning comp
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
   <br/><br/>
-  <a href="https://disura-harmony-hub.vercel.app/"><img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1798356456/Screenshot_2026-12-27_125636_yvydqa.png" /></a>
+  <a href="https://disura-harmony-hub.vercel.app/"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
 </td>
 
 <td width="25%" valign="top" align="center" colspan="3">
