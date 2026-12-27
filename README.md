@@ -217,6 +217,102 @@ A fast learner, strong collaborator, and problem solver — I enjoy turning comp
 
 ---
 
+## Latest Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="25%" valign="top" align="center">
+  <a href="https://github.com/DinilDulneth/careLinkPlatform">
+    <img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1783531625/1777280519498_yrekzy.jpg" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+  </a>
+  <br/>
+  <b>CareLink</b><br/>
+  <sub>Healthcare Microservices Platform</sub><br/><br/>
+  <img src="https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <br/><br/>
+  <a href="https://care-link-platform.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+  <a href="https://github.com/DinilDulneth/careLinkPlatform"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</td>
+
+<td width="25%" valign="top" align="center">
+  <a href="https://github.com/DinilDulneth/KDSeOfficeAPI.git">
+    <img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1770999398/Screenshot_2026-02-01_105353_aot3uh.png" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+  </a>
+  <br/>
+  <b>KDS eOffice</b><br/>
+  <sub>Document Management System</sub><br/><br/>
+  <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <br/><br/>
+  <a href="https://kdseoffice-client-tl5p.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+  <a href="https://github.com/DinilDulneth/KDSeOfficeAPI.git"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</td>
+
+<td width="25%" valign="top" align="center">
+  <a href="https://github.com/investhub-platform/investhub.git">
+    <img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1783531797/1776416527928_sdl4kn.jpg" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+  </a>
+  <br/>
+  <b>InvestHub</b><br/>
+  <sub>Startup Investment Platform</sub><br/><br/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
+  <br/><br/>
+  <a href="https://investhub-seven.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+  <a href="https://github.com/investhub-platform/investhub.git"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</td>
+
+<td width="25%" valign="top" align="center">
+  <a href="https://www.mistcanneries.com/">
+    <img src="https://res.cloudinary.com/dlb3sebxx/image/upload/v1783532615/1782586784584_wypjrl.jpg" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+  </a>
+  <br/>
+  <b>Mist Canneries</b><br/>
+  <sub>Corporate Website</sub><br/><br/>
+  <img src="https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <br/><br/>
+  <a href="https://www.mistcanneries.com/"><img src="https://img.shields.io/badge/Live%20Site-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+  <a href="https://github.com/DinilDulneth/aquapoint-pos.git"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top" align="center">
+  <a href="https://disura-harmony-hub.vercel.app/">
+    <img src="https://placehold.co/600x400/0D1B2A/57C5F7?text=Disura+Harmony+Hub&font=jetbrains-mono" width="100%" style="border-radius:10px;border:1px solid #2176ae;" />
+  </a>
+  <br/>
+  <b>Disura Harmony Hub</b><br/>
+  <sub>Music Streaming Platform</sub><br/><br/>
+  <img src="https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0d1b2a" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <br/><br/>
+  <a href="https://disura-harmony-hub.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-57C5F7?style=flat-square&logo=vercel&logoColor=0d1b2a" /></a>
+</td>
+
+<td width="25%" valign="top" align="center" colspan="3">
+  <br/>
+  <a href="https://github.com/DinilDulneth?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Projects-2176AE?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <br/><br/>
+  <sub><i>More production-grade systems on my GitHub →</i></sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
 ## Contact
 
 <div align="center">
